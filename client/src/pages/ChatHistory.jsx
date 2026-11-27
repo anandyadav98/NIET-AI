@@ -11,7 +11,7 @@ export default function ChatHistory() {
 
   return (
     <div className="mx-auto max-w-3xl">
-      <h1 className="text-2xl font-extrabold tracking-tight">Chat history</h1>
+      <h1 className="text-2xl font-extrabold tracking-tight">Chat History</h1>
       <div className="relative mt-5">
         <Search size={16} className="absolute left-3.5 top-3.5 text-slate-400" />
         <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search conversations…" className="input !pl-10" />
